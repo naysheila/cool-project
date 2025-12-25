@@ -1,0 +1,132 @@
+/* ====== Style untuk Web Note ====== */
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f898ee;
+  background-image: url("background.jpg.jpg");
+  background-size: cover;        /* supaya gambar nutup layar penuh */
+  background-position: center;   /* posisi di tengah */
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  height: auto;
+  min-height: 100vh;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 65px;
+  color: #222;
+  font-family: "Playwrite DE SAS", cursive; /* font khusus judul */
+}
+
+textarea {
+  width: 80%;
+  max-width: 1000px;
+  min-width: 500px;          
+  min-height: 100px;     /* tinggi awal */
+  max-height: 400px;     /* batas maksimal*/
+  height: auto;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  overflow-y: hidden;    /* biar gak muncul scrollbar */
+}
+
+}
+
+
+.save-btn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: "Josefin Sans", sans-serif;
+}
+
+.save-btn:hover {
+  background-color: #218838;
+}
+
+.note {
+  display:inline-block;
+  width: 100%;
+  margin-bottom: 16px;
+  break-inside: avoid;
+}
+
+.note-list {
+  column-count: 4;
+  column-gap: 20px;
+  padding: 20px;
+  margin: auto;
+  width: 90%;
+  max-width: 1200px;
+}
+
+.note-card {
+  display: inline-block;     /* wajib untuk bisa kolom */
+  width: 100%;               /* isi penuh tiap kolom */
+  margin: 0 0 20px;          /* jarak antar note */
+  background-color: white;
+  border: 2px solid #ffdab9;
+  border-radius: 12px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+  padding: 12px;
+  height: auto;
+  text-align: left;         /* rata kanan teks */
+  word-wrap: break-word;
+  white-space: pre-wrap;
+  transition: transform 0.2s ease;
+  break-inside: avoid;       /* biar gak terpotong di tengah kolom */
+}
+
+.note-card:hover {
+  transform: scale(1.03);
+}
+
+.note-card p {
+  word-wrap: break-word; 
+  text-align: left;
+  color: #333;
+  margin-bottom: 10px;
+  font-family: "Bricolage Grotesque", sans-serif;
+}
+
+.note-card small {
+  text-align: left;
+  display: block;
+  color: #666;
+  font-size: 12px;
+  margin-top: 5px;
+  background-color: rgba(200, 200, 200, 0.3);
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-family: "Coda", system-ui;
+}
+
+
+.delete-btn {
+  background-color: #f15e5e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 5px 10px; 
+  cursor: pointer;
+  font-size: 13px;
+  font-family: "Josefin Sans", sans-serif;
+}
+
+.delete-btn:hover {
+  background-color: #d9534f;
+}
